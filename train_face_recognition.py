@@ -9,8 +9,8 @@ from tensorflow.keras.preprocessing.image import ImageDataGenerator
 # ----------------------------
 # Configuración (ajusta)
 # ----------------------------
-CELEBA_IMAGES_DIR = "/ruta/a/celeba/images"      # carpeta con imágenes CelebA
-CELEBA_ATTRS_CSV  = "/ruta/a/list_attr_celeba.csv"  # CSV con 40 atributos
+CELEBA_IMAGES_DIR = r"C:\Users\tecpa\OneDrive\Escritorio\Redes Neuronales\Reconocimiento\img_align_celeba\img_align_celeba"  # carpeta con imágenes CelebA
+CELEBA_ATTRS_CSV  = r"C:\Users\tecpa\OneDrive\Escritorio\Redes Neuronales\Reconocimiento\list_attr_celeba.csv"  # CSV con 40 atributos
 OUTPUT_DIR = "./models"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
